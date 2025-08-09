@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Succes">#3F7D58</color>
+    <color name="primary">#70e1f5</color>
+    <color name="secondary">#ffd194</color>
+    <color name="abu">#808080</color>
+    <color name="blue_primary">#2196F3</color>
+    <color name="blue_light">#64B5F6</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="chip_background_color">#F3F3F3</color>
+    <color name="grey">#888888</color>
+    <color name="interest_chip">#E3F2FD</color>
+    <color name="hobby_chip">#E8F5E9</color>
+
+</resources>

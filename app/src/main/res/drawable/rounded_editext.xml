@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <corners android:radius="5dp" /> <!-- Mengatur sudut menjadi bulat -->
+    <solid android:color="#FFFFFF" /> <!-- Warna latar belakang -->
+    <stroke
+        android:width="2dp"
+        android:color="#CCCCCC" /> <!-- Garis tepi -->
+    <padding
+        android:left="16dp"
+        android:right="16dp" /> <!-- Padding dalam -->
+</shape>

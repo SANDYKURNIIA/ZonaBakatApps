@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".ZonaBakatApp.Quiz.QuizFragment">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarQuiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FFFFFF"
+        android:elevation="4dp"
+        android:title="Quiz"
+        android:titleTextColor="#3D5CFF"
+        app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge" />
+
+    <!-- Konten Scrollable -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Ucapan Selamat -->
+            <TextView
+                android:id="@+id/tvCongratulations"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎉 Selamat! 🎉"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#3D5CFF"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvSubCongratulations"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kamu berhasil menyelesaikan materi!"
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Keterangan Selesai Course -->
+            <TextView
+                android:id="@+id/tvCourseComplete"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kamu telah menyelesaikan course: Internet dan Cara Kerjanya"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"
+                android:textColor="#444" />
+
+            <!-- Ilustrasi atau Gambar -->
+            <ImageView
+                android:id="@+id/ivQuizIllustration"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="24dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_quiz_ready"
+                android:contentDescription="Quiz Illustration" />
+
+            <!-- Deskripsi Quiz -->
+            <TextView
+                android:id="@+id/tvQuizDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Sekarang saatnya menguji pemahamanmu. Quiz ini terdiri dari 10 pertanyaan pilihan ganda. Siap untuk mulai?"
+                android:textSize="15sp"
+                android:textColor="#555" />
+
+            <!-- Tombol Mulai Kuis -->
+            <Button
+                android:id="@+id/btnStartQuiz"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mulai Quiz"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="@color/secondary"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <!-- RecyclerView untuk soal -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvQuiz"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:visibility="gone"
+                tools:listitem="@layout/item_question" />
+
+            <!-- Tombol Kirim Jawaban -->
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kirim Jawaban"
+                android:textAllCaps="false"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/Succes"
+                android:layout_marginTop="16dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

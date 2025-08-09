@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home"
+        android:icon="@drawable/home_24px"
+        android:title="Home" />
+    <item
+        android:id="@+id/Quiz"
+        android:icon="@drawable/ic_quiz"
+        android:title="Quiz" />
+
+    <item
+        android:id="@+id/Statistik"
+        android:icon="@drawable/kategori"
+        android:title="Statistik" />
+
+    <item
+        android:id="@+id/Account"
+        android:icon="@drawable/ic_akun"
+        android:title="Profile" />
+
+<!--    <item-->
+<!--        android:id="@+id/Album"-->
+<!--        android:icon="@drawable/ic_album"-->
+<!--        android:title="Album Foto" />-->
+<!--    <item-->
+<!--        android:id="@+id/sensor"-->
+<!--        android:icon="@drawable/sensor"-->
+<!--        android:title="Sensor" />-->
+    <item
+        android:id="@+id/ManageAccount"
+        android:icon="@drawable/ic_manage"
+        android:title="Manage Account" />
+
+</menu>
